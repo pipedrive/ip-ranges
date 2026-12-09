@@ -1,0 +1,8 @@
+{
+  "name": "ip-ranges",
+  "description": "IP addresses of Pipedrive",
+  "owner": "Infra",
+  "type": "misc",
+  "status": "internal",
+  "region-type": "null"
+}
